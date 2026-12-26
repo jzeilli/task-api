@@ -40,7 +40,7 @@ A request is validated by the server first. Only valid data reaches the database
 You need Python 3.10 or newer and Git.
 
 ```bash
-git clone <your-repository-url> task-api
+git clone https://github.com/jzeilli/task-api task-api
 cd task-api
 
 python -m venv .venv
